@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Log in — Zanjeer (Demo)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="demo-banner">DEMO / PROTOTYPE — this form does not create a real account. <span>No data is stored or transmitted.</span></div>
+
+<nav class="nav">
+  <div class="container">
+    <a href="index.html" class="brand"><span class="dot"></span>Zanjeer</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="how-it-works.html">How it works</a>
+      <a href="refer-earn.html">Refer &amp; earn</a>
+      <a href="wallet.html">Wallet</a>
+      <a href="rewards.html">Rewards</a>
+      <a href="faq.html">FAQ</a>
+      <a href="login.html" class="nav-cta active">Log in</a>
+    </div>
+    <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+  </div>
+</nav>
+
+<section style="padding-top:64px;padding-bottom:80px;">
+  <div class="container" style="max-width:440px;">
+    <div class="tabs" style="justify-content:center;">
+      <div class="tab active">Log in</div>
+      <div class="tab">Sign up</div>
+    </div>
+    <div class="panel">
+      <h3 style="margin-bottom:6px;">Welcome back (sample)</h3>
+      <p class="subtle" style="margin-bottom:22px;">This screen only demonstrates the layout — it doesn't authenticate anyone.</p>
+      <form data-demo-form>
+        <div class="field">
+          <label>Phone number or email</label>
+          <input type="text" placeholder="e.g. 98765 43210">
+        </div>
+        <div class="field">
+          <label>Password</label>
+          <input type="password" placeholder="••••••••">
+        </div>
+        <button type="submit" class="btn btn-gold btn-block">Log in</button>
+        <div class="demo-form-note" style="display:none;margin-top:16px;padding:14px 16px;background:var(--teal-soft);border:1px solid var(--teal);border-radius:var(--radius-sm);font-size:14px;">
+          No account was created or accessed — this is a static demo form.
+        </div>
+      </form>
+      <p class="subtle center" style="margin-top:20px;">By continuing you'd normally agree to Terms — not applicable, this is a design demo.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div>
+      <div class="brand" style="margin-bottom:12px;"><span class="dot"></span>Zanjeer</div>
+      <p style="max-width:32ch;color:var(--text-dim-dark);">A UI demo for a referral-rewards product. No real accounts or payments.</p>
+    </div>
+    <div class="foot-cols">
+      <div>
+        <h4>Product</h4>
+        <ul>
+          <li><a href="how-it-works.html">How it works</a></li>
+          <li><a href="refer-earn.html">Refer &amp; earn</a></li>
+          <li><a href="rewards.html">Rewards</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Account</h4>
+        <ul>
+          <li><a href="wallet.html">Wallet</a></li>
+          <li><a href="profile.html">Profile</a></li>
+          <li><a href="login.html">Log in</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <ul><li><a href="faq.html">FAQ</a></li></ul>
+      </div>
+    </div>
+  </div>
+  <div class="container legal">Prototype only — sample data throughout, no real financial functionality.</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
